@@ -14,6 +14,7 @@ import android.widget.*
 import android.text.InputType
 import android.content.pm.PackageManager
 import rikka.shizuku.Shizuku
+import rikka.shizuku.ShizukuRemoteProcess
 import kotlin.math.max
 import kotlin.math.abs
 
@@ -30,7 +31,7 @@ class OverlayHudService : Service() {
     private var timerButton: TextView? = null
 
     private var mainLocked = false
-    private var activeHold: Process? = null
+    private var activeHold: ShizukuRemoteProcess? = null
 
     private var downX = 0f
     private var downY = 0f
